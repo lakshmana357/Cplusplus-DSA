@@ -9,7 +9,7 @@ This repository contains my programming practice.
 - C++
 
 ## Programs
-- Addition
+- Additions
 - Even or Odd
 - Hello World
 - Numbers
